@@ -704,6 +704,7 @@ export default function AdminDashboard() {
                   <div className="border-2 border-dashed border-gray-300 dark:border-gray-700 p-4 text-center rounded-xl relative hover:bg-gray-50 dark:hover:bg-gray-800/50">
                     <input
                       type="file"
+                      accept="image/jpeg,image/png,image/webp"
                       onChange={(e) =>
                         setProductForm({
                           ...productForm,
@@ -832,6 +833,7 @@ export default function AdminDashboard() {
                 <div className="border-2 border-dashed border-gray-300 dark:border-gray-700 p-4 text-center rounded-xl relative hover:bg-gray-50 dark:hover:bg-gray-800/50 mt-2">
                   <input
                     type="file"
+                    accept="image/jpeg,image/png,image/webp"
                     onChange={(e) =>
                       setRentalForm({
                         ...rentalForm,
