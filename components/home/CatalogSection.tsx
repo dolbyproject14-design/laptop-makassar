@@ -17,6 +17,11 @@ const sortOptions = [
   { value: "harga-tinggi", label: "Harga: Tinggi → Rendah" },
   { value: "nama", label: "Nama A-Z" },
 ];
+const defaultFilters = {
+  searchQuery: "",
+  activeCategory: "Semua",
+  sortBy: "terbaru"
+};
 
 export default function CatalogSection() {
   const [searchQuery, setSearchQuery] = useState("");

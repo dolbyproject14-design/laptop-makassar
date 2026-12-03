@@ -3,10 +3,9 @@ import type { Product } from "@/lib/data/products";
 import { getDesignData } from "@/lib/data/products";
 
 export default function DesignSection({ product }: { product: Product }) {
-  // 1. Ambil data cadangan (otomatis) jika dashboard kosong
+
   const fallback = getDesignData(product);
 
-  // 2. PRIORITASKAN DATA DARI DASHBOARD (product.design)
   const design = {
     material: product.design?.material || fallback.material,
     color: product.design?.color || fallback.color,
