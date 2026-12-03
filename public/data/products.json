@@ -1,5 +1,33 @@
 [
   {
+    "id": "1796312361988",
+    "slug": "asus-tuf-a15-fa506ncr-ryzen-5-7535hs-16-512-gb-rtx-3050-4gb",
+    "name": "ASUS TUF A15 FA506NCR Ryzen 5-7535HS 16/512 GB RTX 3050-4GB",
+    "brand": "ASUS",
+    "price": 12300000,
+    "category": "Gaming",
+    "condition": "Baru",
+    "description": "Selalu siap untuk beraksi, TUF Gaming A15 unggul dalam gaming, streaming, dan segalanya. CPU AMD Ryzen™ 7 Hingga 8-core dapat mengaktifkan sebanyak 16 thread untuk melakukan multitasking dan banyak lagi. Untuk mendapatkan nama TUF Gaming, laptop ini harus berhasil bertahan dari baterai tes MIL-STD-810H dengan standart yang ketat. Perangkat uji terkena tetesan, getaran, kelembapan, dan suhu ekstrem untuk memastikan keandalan. Dapat diandalkan bahkan dalam kondisi yang paling keras, A15 lebih dari mampu menahan benturan dan benturan yang tidak disengaja dalam kehidupan sehari-hari.",
+    "isSoldOut": false,
+    "design": {
+      "material": "",
+      "color": "",
+      "weight": "",
+      "thickness": ""
+    },
+    "specs": {
+      "cpu": "AMD RYZEN 5",
+      "ram": "16",
+      "storage": "512",
+      "gpu": "RTX 3050-4GM",
+      "screen": "",
+      "battery": "",
+      "weight": "",
+      "os": "WINDOWS 11"
+    },
+    "imageUrl": "/images/products/img-1796312359374.jpg"
+  },
+  {
     "id": "1793434028279",
     "slug": "acer-nitro-v15-anv15-51-",
     "name": "ACER NITRO V15 (ANV15-51)",
