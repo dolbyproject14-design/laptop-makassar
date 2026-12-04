@@ -102,7 +102,7 @@
       "storage": "512GB SSD",
       "gpu": "RTX 4060"
     },
-    "minDays": 2
+    "minDays": 1
   },
   {
     "id": "r8",
